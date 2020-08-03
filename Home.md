@@ -1,1 +1,1 @@
-[ProgEdu建置流程](https://hackmd.io/2WghIgBwQIOIiOMibE94xg)
+ProgEdu建置流程目前在在developer分支的README.md
